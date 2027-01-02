@@ -36,12 +36,35 @@
       padding: 40px 20px 90px;
     }
     .product {
-      max-width: 400px;
-      margin: 30px auto;
-      padding: 35px;
-      background: #e5d8c8;
-      border-radius: 8px;
-    }
+  max-width: 400px;
+  margin: 35px auto;
+  padding: 30px;
+  background: #fffaf4;
+  border: 1px solid #e5d8c8;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(64, 55, 47, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(64, 55, 47, 0.12);
+}
+    
+.product h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: normal;
+  color: #40372f;
+  margin-bottom: 12px;
+}
+
+.product p {
+  font-family: Arial, sans-serif;
+  color: #776653;
+  line-height: 1.7;
+  font-size: 14px;
+}
     .signature {
   text-align: center;
   padding: 75px 25px;
