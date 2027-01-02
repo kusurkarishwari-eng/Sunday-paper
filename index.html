@@ -14,11 +14,31 @@
       font-family: Georgia, serif;
     }
     header {
-      padding: 25px;
-      text-align: center;
-      border-bottom: 1px solid #d8caba;
-      letter-spacing: 3px;
+  padding: 22px 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f5f0e8;
+  border-bottom: 1px solid #e5d8c8;
+  letter-spacing: 3px;
+  font-size: 14px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
     }
+    header a {
+  color: #776653;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-left: 18px;
+  transition: color 0.3s ease;
+}
+
+header a:hover {
+  color: #b8a38d;
+}
     .hero {
       text-align: center;
       padding: 100px 20px;
